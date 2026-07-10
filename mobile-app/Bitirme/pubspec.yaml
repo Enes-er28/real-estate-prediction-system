@@ -1,0 +1,35 @@
+name: bitirme
+description: "A new Flutter project."
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  tflite_flutter: ^0.12.1
+  flutter_svg: ^2.0.7
+  model_viewer_plus: ^1.9.0
+  flutter_map: ^6.0.1
+  latlong2: ^0.9.0
+  csv: ^6.0.0
+  fl_chart: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/car_price_model_v5.tflite
+    - assets/images/
+    - assets/models/
+    - assets/araba_oneri.json
+    - assets/car_app_config.json
+    - assets/ev_fiyat.tflite
+    - assets/data/emlak_verileri.csv
+
